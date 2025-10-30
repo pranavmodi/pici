@@ -1,0 +1,40 @@
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.12.1
+psycopg2-binary==2.9.9
+
+# OpenAI (must be >=2.6.1 for Responses API)
+openai>=2.6.1
+
+# Environment and Configuration
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# HTTP Requests
+httpx==0.25.2
+requests==2.31.0
+
+# Web Search (for competitor research)
+google-search-results==2.4.2
+
+# Data Processing
+pandas==2.1.4
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# CORS (FastAPI has built-in CORS support)
+# python-cors==1.0.0  # Not needed - using FastAPI's CORSMiddleware
+
+# Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
